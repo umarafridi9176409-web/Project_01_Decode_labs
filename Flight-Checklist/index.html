@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A comprehensive flight checklist and travel preparation guide.">
+    <title>Flight Checklist - Premium Travel Companion</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-plane-departure"></i> FlightCheck
+            </a>
+            
+            <input class="menu-btn" type="checkbox" id="menu-btn" />
+            <label class="menu-icon" for="menu-btn">
+                <span class="navicon"></span>
+            </label>
+            
+            <nav class="nav-menu" aria-label="Main Navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#checklist" class="nav-link">Checklist</a>
+                <a href="#safety" class="nav-link">Safety</a>
+                <a href="#timeline" class="nav-link">Timeline</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Flight Checklist</h1>
+                <p>Your ultimate pre-flight preparation guide. Ensure a smooth, safe, and relaxing journey with our comprehensive checklist and travel tips.</p>
+                <a href="#checklist" class="btn btn-primary">Start Checklist</a>
+            </div>
+        </section>
+
+        <!-- Checklist Section -->
+        <section id="checklist">
+            <div class="container">
+                <h2>Flight Checklist</h2>
+                <p class="section-subtitle">Don't leave for the airport without these essentials.</p>
+                
+                <div class="checklist-grid">
+                    <!-- Checklist Items -->
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-passport" class="check-input">
+                        <label for="check-passport" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Passport</h3>
+                            <p>Valid for at least 6 months</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-visa" class="check-input">
+                        <label for="check-visa" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Visa</h3>
+                            <p>Printed or e-Visa document</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-boarding" class="check-input">
+                        <label for="check-boarding" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Boarding Pass</h3>
+                            <p>Mobile or printed copy</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-ticket" class="check-input">
+                        <label for="check-ticket" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Flight Ticket</h3>
+                            <p>Booking confirmation reference</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-luggage" class="check-input">
+                        <label for="check-luggage" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Luggage</h3>
+                            <p>Checked baggage packed</p>
+                        </div>
+                        <span class="status-badge">Essential</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-carryon" class="check-input">
+                        <label for="check-carryon" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Carry-on Bag</h3>
+                            <p>Under airline weight limits</p>
+                        </div>
+                        <span class="status-badge">Essential</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-insurance" class="check-input">
+                        <label for="check-insurance" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Travel Insurance</h3>
+                            <p>Policy details and contact</p>
+                        </div>
+                        <span class="status-badge">Recommended</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-powerbank" class="check-input">
+                        <label for="check-powerbank" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Power Bank</h3>
+                            <p>Must be in carry-on bag</p>
+                        </div>
+                        <span class="status-badge">Essential</span>
+                    </article>
+
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-charger" class="check-input">
+                        <label for="check-charger" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Phone Charger</h3>
+                            <p>Cable and universal adapter</p>
+                        </div>
+                        <span class="status-badge">Essential</span>
+                    </article>
+
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-medicines" class="check-input">
+                        <label for="check-medicines" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Medicines</h3>
+                            <p>Prescriptions in carry-on</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-wallet" class="check-input">
+                        <label for="check-wallet" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Wallet</h3>
+                            <p>Cash, credit cards, currency</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-id" class="check-input">
+                        <label for="check-id" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>ID Card</h3>
+                            <p>National identification card</p>
+                        </div>
+                        <span class="status-badge">Required</span>
+                    </article>
+                    
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-water" class="check-input">
+                        <label for="check-water" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Water Bottle</h3>
+                            <p>Empty before security check</p>
+                        </div>
+                        <span class="status-badge">Recommended</span>
+                    </article>
+
+                    <article class="checklist-card">
+                        <input type="checkbox" id="check-emergency" class="check-input">
+                        <label for="check-emergency" class="check-label"><i class="fa-solid fa-check"></i></label>
+                        <div class="checklist-content">
+                            <h3>Emergency Contact</h3>
+                            <p>Written on a physical card</p>
+                        </div>
+                        <span class="status-badge">Recommended</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Information Section -->
+        <section id="safety" class="safety">
+            <div class="container">
+                <h2>Safety Information</h2>
+                <p class="section-subtitle">Important rules and guidelines for a safe flight.</p>
+                
+                <div class="safety-grid">
+                    <article class="safety-card">
+                        <div class="safety-icon">
+                            <i class="fa-solid fa-chair"></i>
+                        </div>
+                        <h3>Seat Belt</h3>
+                        <p>Keep your seat belt fastened at all times while seated, especially during turbulence.</p>
+                    </article>
+                    
+                    <article class="safety-card">
+                        <div class="safety-icon">
+                            <i class="fa-solid fa-door-open"></i>
+                        </div>
+                        <h3>Emergency Exit</h3>
+                        <p>Locate your nearest emergency exit. Note that the nearest exit may be behind you.</p>
+                    </article>
+                    
+                    <article class="safety-card">
+                        <div class="safety-icon">
+                            <i class="fa-solid fa-ban-smoking"></i>
+                        </div>
+                        <h3>Cabin Rules</h3>
+                        <p>Smoking, including e-cigarettes, is strictly prohibited in all areas of the aircraft.</p>
+                    </article>
+                    
+                    <article class="safety-card">
+                        <div class="safety-icon">
+                            <i class="fa-solid fa-suitcase-rolling"></i>
+                        </div>
+                        <h3>Carry-on Guidelines</h3>
+                        <p>Store your carry-on luggage securely in the overhead bins or under the seat in front of you.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flight Preparation Timeline Section -->
+        <section id="timeline">
+            <div class="container">
+                <h2>Preparation Timeline</h2>
+                <p class="section-subtitle">Your step-by-step guide to a stress-free departure.</p>
+                
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-time">24 Hours Before</div>
+                            <h3>Online Check-in</h3>
+                            <p>Check in online to secure your seat and receive your digital boarding pass.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-time">12 Hours Before</div>
+                            <h3>Final Packing</h3>
+                            <p>Review the flight checklist and ensure all documents and bags are ready.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-time">6 Hours Before</div>
+                            <h3>Check Flight Status</h3>
+                            <p>Verify if there are any delays and plan your route to the airport accordingly.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-time">3 Hours Before</div>
+                            <h3>Airport Arrival</h3>
+                            <p>Arrive at the airport, drop off checked luggage, and proceed to security screening.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-time">45 Mins Before</div>
+                            <h3>Boarding</h3>
+                            <p>Proceed to your gate and have your boarding pass and passport ready for inspection.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-time">0 Mins</div>
+                            <h3>Take Off</h3>
+                            <p>Fasten your seatbelt, switch devices to airplane mode, and enjoy your flight.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-subtitle">Common queries to help you prepare better.</p>
+                
+                <div class="accordion">
+                    <!-- FAQ 1 -->
+                    <article class="accordion-item">
+                        <input type="checkbox" id="faq1" class="accordion-input">
+                        <label for="faq1" class="accordion-header">
+                            When should I check in for my flight?
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </label>
+                        <div class="accordion-content">
+                            <p>Online check-in typically opens 24 hours before departure. We recommend checking in as soon as it opens to secure your preferred seat. Airport check-in counters usually close 45-60 minutes before departure.</p>
+                        </div>
+                    </article>
+                    
+                    <!-- FAQ 2 -->
+                    <article class="accordion-item">
+                        <input type="checkbox" id="faq2" class="accordion-input">
+                        <label for="faq2" class="accordion-header">
+                            What are the passport requirements?
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </label>
+                        <div class="accordion-content">
+                            <p>Your passport must be valid for at least 6 months beyond your planned date of return. Ensure you have at least two blank pages for entry/exit stamps. Visa requirements vary by destination.</p>
+                        </div>
+                    </article>
+                    
+                    <!-- FAQ 3 -->
+                    <article class="accordion-item">
+                        <input type="checkbox" id="faq3" class="accordion-input">
+                        <label for="faq3" class="accordion-header">
+                            What is the baggage allowance?
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </label>
+                        <div class="accordion-content">
+                            <p>Baggage allowance depends on your ticket class. Typically, economy class includes one carry-on bag (up to 7kg) and one checked bag (up to 23kg). Always check your specific airline's policy before packing.</p>
+                        </div>
+                    </article>
+                    
+                    <!-- FAQ 4 -->
+                    <article class="accordion-item">
+                        <input type="checkbox" id="faq4" class="accordion-input">
+                        <label for="faq4" class="accordion-header">
+                            What items are prohibited in security?
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </label>
+                        <div class="accordion-content">
+                            <p>Prohibited items include liquids over 100ml, sharp objects, flammable materials, and firearms. All liquids must be in a transparent resealable plastic bag. Power banks must be carried in hand luggage, not checked baggage.</p>
+                        </div>
+                    </article>
+                    
+                    <!-- FAQ 5 -->
+                    <article class="accordion-item">
+                        <input type="checkbox" id="faq5" class="accordion-input">
+                        <label for="faq5" class="accordion-header">
+                            When does the boarding gate close?
+                            <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                        </label>
+                        <div class="accordion-content">
+                            <p>Boarding gates usually close 15-20 minutes before the scheduled departure time. Ensure you arrive at the gate at least 45 minutes before departure to allow sufficient time for the boarding process.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <p>Have questions about your upcoming flight? Our support team is here to assist you 24/7 with any travel-related queries.</p>
+                        <img src="images/passport.webp" alt="Passport and travel documents" width="600" height="400" loading="lazy" style="border-radius: 12px; box-shadow: var(--shadow-md);">
+                    </div>
+                    
+                    <div class="contact-card">
+                        <form action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-control" required placeholder="John Doe">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-control" required placeholder="john@example.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" class="form-control" required placeholder="How can we help you?"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="footer-logo">
+                        <i class="fa-solid fa-plane-departure"></i> FlightCheck
+                    </a>
+                    <p class="footer-p">Your ultimate companion for safe and stress-free air travel preparation.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#checklist">Flight Checklist</a></li>
+                        <li><a href="#safety">Safety Rules</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">Contact Information</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:support@flightcheck.com"><i class="fa-solid fa-envelope"></i> support@flightcheck.com</a></li>
+                        <li><a href="tel:+1234567890"><i class="fa-solid fa-phone"></i> +1 (234) 567-890</a></li>
+                        <li><a href="#"><i class="fa-solid fa-location-dot"></i> 123 Aviation Way, Sky City</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Flight Checklist. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
